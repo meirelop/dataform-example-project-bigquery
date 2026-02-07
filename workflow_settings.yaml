@@ -1,5 +1,5 @@
-defaultProject: dataform-demos
-defaultLocation: us
-defaultDataset: dataform
+defaultProject: weavenn-uat
+defaultLocation: eu
+defaultDataset: staging_wbo
 defaultAssertionDataset: dataform_assertions
 dataformCoreVersion: 3.0.37
